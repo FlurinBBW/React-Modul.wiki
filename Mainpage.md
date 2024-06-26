@@ -83,13 +83,3 @@ Um das Projekt lokal auszuführen, verwenden Sie den folgenden Befehl:
 npm start
 ```
 Dies startet den Entwicklungsserver und öffnet die Anwendung in Ihrem Standardbrowser.
-
-## Mitwirken
-Wenn Sie zum Projekt beitragen möchten, forken Sie bitte das Repository und erstellen Sie einen Pull-Request mit Ihren Änderungen.
-
-## Lizenz
-Dieses Projekt ist unter der MIT-Lizenz lizenziert.
-
----
-
-Diese Wiki bietet einen Überblick über das Projekt, Anweisungen für den Einstieg, Details zur Struktur und den Komponenten sowie Richtlinien zum Ausführen des Projekts.
